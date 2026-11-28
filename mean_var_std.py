@@ -38,3 +38,4 @@ def calculate(lst):
             arr.sum()
         ]
     }
+    return result
